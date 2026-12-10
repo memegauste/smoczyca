@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM python:3.15.0-alpine3.24
+FROM python:3.15.3-alpine3.25
 WORKDIR /code
 
 ENV PYTHONDONTWRITEBYTECODE 1
